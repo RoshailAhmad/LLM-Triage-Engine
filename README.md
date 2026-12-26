@@ -1,7 +1,7 @@
-# CivicPulse
+# LLM-Triage-Engine
 
-[![CI](https://github.com/RoshailAhmad/CivicPulse/actions/workflows/ci.yml/badge.svg?branch=dev)](https://github.com/RoshailAhmad/CivicPulse/actions/workflows/ci.yml)
-[![CD](https://github.com/RoshailAhmad/CivicPulse/actions/workflows/cd.yml/badge.svg?branch=main)](https://github.com/RoshailAhmad/CivicPulse/actions/workflows/cd.yml)
+[![CI](https://github.com/RoshailAhmad/LLM-Triage-Engine/actions/workflows/ci.yml/badge.svg?branch=dev)](https://github.com/RoshailAhmad/LLM-Triage-Engine/actions/workflows/ci.yml)
+[![CD](https://github.com/RoshailAhmad/LLM-Triage-Engine/actions/workflows/cd.yml/badge.svg?branch=main)](https://github.com/RoshailAhmad/LLM-Triage-Engine/actions/workflows/cd.yml)
 
 Municipal complaint intake, AI triage and operations platform.
 CS4032 Software Construction and Design, Assignment 01.
@@ -13,7 +13,7 @@ floors"* into a form. In most cities that text lands in one unsorted queue, behi
 streetlight complaints, because nothing read it. Dropdowns don't fix it: citizens pick the
 wrong category or "Other", and they can't judge urgency. The information is in the text.
 
-CivicPulse reads every complaint with a language model, assigns a **category**, a
+LLM-Triage-Engine reads every complaint with a language model, assigns a **category**, a
 **priority** and a **one-line summary**, stores it durably and shows it on a live
 operations dashboard. The reader is replaceable (hosted LLM, local model, keyword rules),
 and when the clever one is slow, rate-limited or wrong, the system falls back to rules.
@@ -50,8 +50,8 @@ only service on both networks. See [docs/ENGINEERING-NOTES.md](docs/ENGINEERING-
 Requires Docker Desktop (with Compose v2) and Git.
 
 ```bash
-git clone https://github.com/RoshailAhmad/CivicPulse.git
-cd CivicPulse
+git clone https://github.com/RoshailAhmad/LLM-Triage-Engine.git
+cd LLM-Triage-Engine
 cp .env.example .env          # Windows PowerShell: copy .env.example .env
 docker compose up --build
 ```
